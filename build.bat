@@ -37,3 +37,5 @@ echo [10/10] Setup manifest setting
 .\rcedit-x64.exe "C:\Users\DELL\Desktop\idlb-go\assets\bin\setup.exe" --application-manifest .\app.manifest
 
 
+xcopy .\assets\bin\setup.exe .\dist\ /s /e /y
+explorer .\dist\

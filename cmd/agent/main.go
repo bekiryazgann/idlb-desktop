@@ -10,6 +10,7 @@ import (
 	"time"
 
 	intsvc "github.com/bekiryazgann/idlb/internal/service"
+	"github.com/bekiryazgann/idlb/internal/wallpaper"
 
 	"github.com/bekiryazgann/idlb/internal/db"
 	"github.com/bekiryazgann/idlb/internal/license"
@@ -24,6 +25,7 @@ const (
 
 func lifeLoop() {
 	license.Control()
+	wallpaper.Control()
 }
 
 type idlbService struct{}

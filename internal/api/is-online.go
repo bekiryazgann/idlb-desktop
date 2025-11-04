@@ -2,7 +2,7 @@ package api
 
 func IsOnline() bool {
 	client := getClient()
-	
+
 	resp, err := client.R().
 		Get("/")
 	if err != nil {

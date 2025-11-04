@@ -10,7 +10,7 @@ go build -o assets/bin/agent.exe .\cmd\agent\main.go
 if errorlevel 1 ( echo Error: tray & exit /b 1 )
 
 echo [3/4] Setup app building
-go build -o assets/bin/setup.exe .\cmd\setup\main.go
+go build -o assets/bin/setup-dev.exe .\cmd\setup\main.go
 if errorlevel 1 ( echo Error: tray & exit /b 1 )
 
 echo [4/4] Icon setting
